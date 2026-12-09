@@ -1,9 +1,9 @@
 {
-  "versao": "0.9.2",
-  "arquivo": "aura-sala1-0.9.2.zip",
-  "sha256": "fd842277ef924b6a360360ebbcd11431062aa067fb6aa154e1cf4d1a9b59de96",
-  "tamanho": 34457199,
+  "versao": "0.9.3",
+  "arquivo": "aura-sala1-0.9.3.zip",
+  "sha256": "9bc17d833e5a16adf816d979bf1ff2b47019708ceafa3be28fb022f24ebada9c",
+  "tamanho": 34458966,
   "exeMinimo": "0.9.0",
-  "notas": "Cronômetro só começa depois da fala inicial da AURA (mínimo 31 s), áudio do briefing com mais tempo para carregar",
-  "publicado": "2026-12-09 14:19"
+  "notas": "Qualidade máxima para notebook; staff mostra barra de download, botão Aplicar destacado e aviso de instalação",
+  "publicado": "2026-12-09 16:30"
 }
