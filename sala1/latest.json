@@ -1,9 +1,9 @@
 {
-  "versao": "0.9.1",
-  "arquivo": "aura-sala1-0.9.1.zip",
-  "sha256": "bfacbefffc17a6e47527e6b7b77b2a0f9e93769659ea250dbb263a9aef6260f6",
-  "tamanho": 34456930,
+  "versao": "0.9.2",
+  "arquivo": "aura-sala1-0.9.2.zip",
+  "sha256": "fd842277ef924b6a360360ebbcd11431062aa067fb6aa154e1cf4d1a9b59de96",
+  "tamanho": 34457199,
   "exeMinimo": "0.9.0",
-  "notas": "Tela de sistemas compacta (térmica não passa das legendas), fórmulas com °C, campos térmicos pelas setas",
-  "publicado": "2026-12-09 12:04"
+  "notas": "Cronômetro só começa depois da fala inicial da AURA (mínimo 31 s), áudio do briefing com mais tempo para carregar",
+  "publicado": "2026-12-09 14:19"
 }
