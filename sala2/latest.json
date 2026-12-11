@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.8",
-  "arquivo": "aura-sala2-1.9.8.zip",
-  "sha256": "72b9846f0f1bf5a55ef20ed8edeb9580154cc46852972abf0c54724a48de9d3a",
-  "tamanho": 33502703,
+  "versao": "1.9.9",
+  "arquivo": "aura-sala2-1.9.9.zip",
+  "sha256": "f5c78537debd94f5eabd787bc2bcd06eea69bb9ba6133981ddd286924c877275",
+  "tamanho": 33502775,
   "exeMinimo": "1.9.0",
-  "notas": "Tubos começam VERMELHO (não mais laranja) e só trocam para VERDE. Filtro do propulsor vale também se for montado durante o diagnóstico da AURA.",
-  "publicado": "2026-12-10 23:19"
+  "notas": "Atalho de reiniciar a sessão passa para Alt+Shift+F11 (sai o Alt+Shift+F4): zera app e controladora e reabre o aplicativo em tela cheia.",
+  "publicado": "2026-12-10 23:20"
 }
