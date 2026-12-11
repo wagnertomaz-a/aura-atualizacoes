@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.9",
-  "arquivo": "aura-sala2-1.9.9.zip",
-  "sha256": "f5c78537debd94f5eabd787bc2bcd06eea69bb9ba6133981ddd286924c877275",
-  "tamanho": 33502775,
+  "versao": "1.9.10",
+  "arquivo": "aura-sala2-1.9.10.zip",
+  "sha256": "0b68d6aa82c1829cce76f7315c26ea03b98c8df1d0872910793ad4b09ddd5c2b",
+  "tamanho": 33503973,
   "exeMinimo": "1.9.0",
-  "notas": "Atalho de reiniciar a sessão passa para Alt+Shift+F11 (sai o Alt+Shift+F4): zera app e controladora e reabre o aplicativo em tela cheia.",
-  "publicado": "2026-12-10 23:20"
+  "notas": "Serial: linhas limpas (verbo em maiúsculas, sem linha vazia, só ASCII, fila de escrita), hex no registro do staff e ERR com as linhas que causaram. Stand-by da controladora 0.5.1 (app não manda luz/fumaça no reset). Fumaça 10 s no início; decolagem: luz volta e fumaça para em 15 s. LCD da senha com asteriscos, * apaga 1, # apaga tudo, erro por 2 s.",
+  "publicado": "2026-12-10 23:25"
 }
