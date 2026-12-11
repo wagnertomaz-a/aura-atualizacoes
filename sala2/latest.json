@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.1",
-  "arquivo": "aura-sala2-1.9.1.zip",
-  "sha256": "69f7a3d46024d011dd5a44610cd000680c8e26c30ffe0630ce2950db66762abe",
-  "tamanho": 33499628,
+  "versao": "1.9.2",
+  "arquivo": "aura-sala2-1.9.2.zip",
+  "sha256": "0bf7983eebcfa8f43a91b0217114b8ba560ccc4f1c0fbde4d92011aac327e6d9",
+  "tamanho": 33500940,
   "exeMinimo": "1.9.0",
-  "notas": "Qualidade alta para o PC novo da TV: animações a 60 quadros/s, brilho com desfoque e estrelas em resolução cheia (sem o modo leve do mini PC).",
-  "publicado": "2026-12-09 00:22"
+  "notas": "Tubo do R1 fica verde quando o Genius termina (reforço do comando). Decolagem de 18 s com ronco grave forte nas caixas.",
+  "publicado": "2026-12-10 22:44"
 }
