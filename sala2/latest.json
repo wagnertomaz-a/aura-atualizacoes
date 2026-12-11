@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.6",
-  "arquivo": "aura-sala2-1.9.6.zip",
-  "sha256": "20cace7130251ea8049abbabf09d346ec6de2d26cb4586f25369feff1bf4892e",
-  "tamanho": 33502226,
+  "versao": "1.9.7",
+  "arquivo": "aura-sala2-1.9.7.zip",
+  "sha256": "937861e61504ec2bbe68f80abc6f7528e6d081c656bfb5af489548b4827e0d9e",
+  "tamanho": 33502561,
   "exeMinimo": "1.9.0",
-  "notas": "Staff: botões para testar cada tubo (R1 Genius, R2 filtro, R3 navegação) e voltar os tubos ao início.",
-  "publicado": "2026-12-10 22:54"
+  "notas": "Início: luz apagada, rotolights e fumaça 15 s. Luz volta com os 3 tubos verdes. Decolagem: apaga a luz, fumaça 15 s e acende no fim. Cálculo 5: N vira ciclos.",
+  "publicado": "2026-12-10 23:11"
 }
