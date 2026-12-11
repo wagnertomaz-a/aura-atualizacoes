@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.4",
-  "arquivo": "aura-sala2-1.9.4.zip",
-  "sha256": "05f087be7fa062956ea66b02f69b1a996be4fa278ea6b363154c1b9249e668a5",
-  "tamanho": 33502073,
+  "versao": "1.9.5",
+  "arquivo": "aura-sala2-1.9.5.zip",
+  "sha256": "176b5f3b899dd9b4cd976a85a5c5f6deef51161430089c155fdb1467330028a9",
+  "tamanho": 33502075,
   "exeMinimo": "1.9.0",
-  "notas": "Código criptografado na TV depois do chip novo (símbolos do quadro Dados do Reator); senha final da bancada do chip = 6159.",
-  "publicado": "2026-12-10 22:47"
+  "notas": "Senha final da bancada do chip volta a 38152: 5 símbolos criptografados na TV depois do chip novo. 6159 fica só na porta de saída.",
+  "publicado": "2026-12-10 22:51"
 }
