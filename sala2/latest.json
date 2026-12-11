@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.5",
-  "arquivo": "aura-sala2-1.9.5.zip",
-  "sha256": "176b5f3b899dd9b4cd976a85a5c5f6deef51161430089c155fdb1467330028a9",
-  "tamanho": 33502075,
+  "versao": "1.9.6",
+  "arquivo": "aura-sala2-1.9.6.zip",
+  "sha256": "20cace7130251ea8049abbabf09d346ec6de2d26cb4586f25369feff1bf4892e",
+  "tamanho": 33502226,
   "exeMinimo": "1.9.0",
-  "notas": "Senha final da bancada do chip volta a 38152: 5 símbolos criptografados na TV depois do chip novo. 6159 fica só na porta de saída.",
-  "publicado": "2026-12-10 22:51"
+  "notas": "Staff: botões para testar cada tubo (R1 Genius, R2 filtro, R3 navegação) e voltar os tubos ao início.",
+  "publicado": "2026-12-10 22:54"
 }
