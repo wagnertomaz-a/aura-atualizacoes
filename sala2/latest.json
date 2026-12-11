@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.13",
-  "arquivo": "aura-sala2-1.9.13.zip",
-  "sha256": "e2be4d7b68755b48ba1b1d6f4a6584b15559748e4bf435e12d6d7c8712338f65",
-  "tamanho": 33505185,
+  "versao": "1.9.14",
+  "arquivo": "aura-sala2-1.9.14.zip",
+  "sha256": "7b76293b8e687f2d8e52e4c94dc49245575be441e608a66326d61bd6b64952fd",
+  "tamanho": 33505219,
   "exeMinimo": "1.9.0",
-  "notas": "Comandos para a controladora um de cada vez: cada linha espera o OK; se vier ERR parse (linha estragada) ou nenhuma resposta, manda de novo (até 3 vezes). Tubos, luz e fumaça não falham mais por linha recusada.",
-  "publicado": "2026-12-11 00:38"
+  "notas": "Comandos um por vez com confirmação: se a controladora recusar (ERR parse) ou não responder, repete até 6 vezes com espera crescente. Corrige tubos e luz que falhavam durante o jogo.",
+  "publicado": "2026-12-11 00:39"
 }
