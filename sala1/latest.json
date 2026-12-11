@@ -1,9 +1,9 @@
 {
-  "versao": "0.9.4",
-  "arquivo": "aura-sala1-0.9.4.zip",
-  "sha256": "b8039d4931cec95ac743501b2be977bc23f432e4ed856215dbc208cd45172e40",
-  "tamanho": 34459476,
+  "versao": "0.9.5",
+  "arquivo": "aura-sala1-0.9.5.zip",
+  "sha256": "f4c38cc989dce9b313d464df90568511f57eb8359c6a02f392058749f80e1465",
+  "tamanho": 34459788,
   "exeMinimo": "0.9.0",
-  "notas": "Alt+Shift+F3 reinicia AURA e controladora; botão de teste da máquina de fumaça no staff",
-  "publicado": "2026-12-11 00:21"
+  "notas": "Símbolos da criptografia conferidos com a arte do totem (S, V, W, H, J, M, números); palavras cabem no quadro",
+  "publicado": "2026-12-11 12:03"
 }
