@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.10",
-  "arquivo": "aura-sala2-1.9.10.zip",
-  "sha256": "0b68d6aa82c1829cce76f7315c26ea03b98c8df1d0872910793ad4b09ddd5c2b",
-  "tamanho": 33503973,
+  "versao": "1.9.11",
+  "arquivo": "aura-sala2-1.9.11.zip",
+  "sha256": "fd678ecd98733bd501840b6c6dff6efe0dbc836bb416f9f610973b1591ec4c3b",
+  "tamanho": 33504093,
   "exeMinimo": "1.9.0",
-  "notas": "Serial: linhas limpas (verbo em maiúsculas, sem linha vazia, só ASCII, fila de escrita), hex no registro do staff e ERR com as linhas que causaram. Stand-by da controladora 0.5.1 (app não manda luz/fumaça no reset). Fumaça 10 s no início; decolagem: luz volta e fumaça para em 15 s. LCD da senha com asteriscos, * apaga 1, # apaga tudo, erro por 2 s.",
-  "publicado": "2026-12-10 23:25"
+  "notas": "Correção urgente: a 1.9.10 não conectava com a controladora (erro no envio do HELLO). Volta a conectar como na 1.9.9, mantendo o LCD da senha, a fumaça e o hexadecimal no staff.",
+  "publicado": "2026-12-11 00:00"
 }
