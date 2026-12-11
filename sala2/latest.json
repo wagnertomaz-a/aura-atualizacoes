@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.2",
-  "arquivo": "aura-sala2-1.9.2.zip",
-  "sha256": "0bf7983eebcfa8f43a91b0217114b8ba560ccc4f1c0fbde4d92011aac327e6d9",
-  "tamanho": 33500940,
+  "versao": "1.9.3",
+  "arquivo": "aura-sala2-1.9.3.zip",
+  "sha256": "09a8170e2736967c3ac182678eb143c33dd369f876b38165c23bcb0de691be5f",
+  "tamanho": 33501310,
   "exeMinimo": "1.9.0",
-  "notas": "Tubo do R1 fica verde quando o Genius termina (reforço do comando). Decolagem de 18 s com ronco grave forte nas caixas.",
-  "publicado": "2026-12-10 22:44"
+  "notas": "Atalhos do mediador: Alt+Shift+F12 acende/apaga a luz da sala; Alt+Shift+F4 reinicia o jogo (app e controladora).",
+  "publicado": "2026-12-10 22:45"
 }
