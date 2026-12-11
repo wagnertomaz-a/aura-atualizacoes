@@ -1,9 +1,9 @@
 {
-  "versao": "0.9.3",
-  "arquivo": "aura-sala1-0.9.3.zip",
-  "sha256": "9bc17d833e5a16adf816d979bf1ff2b47019708ceafa3be28fb022f24ebada9c",
-  "tamanho": 34458966,
+  "versao": "0.9.4",
+  "arquivo": "aura-sala1-0.9.4.zip",
+  "sha256": "b8039d4931cec95ac743501b2be977bc23f432e4ed856215dbc208cd45172e40",
+  "tamanho": 34459476,
   "exeMinimo": "0.9.0",
-  "notas": "Qualidade máxima para notebook; staff mostra barra de download, botão Aplicar destacado e aviso de instalação",
-  "publicado": "2026-12-09 16:30"
+  "notas": "Alt+Shift+F3 reinicia AURA e controladora; botão de teste da máquina de fumaça no staff",
+  "publicado": "2026-12-11 00:21"
 }
