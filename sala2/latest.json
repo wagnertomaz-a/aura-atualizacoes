@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.12",
-  "arquivo": "aura-sala2-1.9.12.zip",
-  "sha256": "07190971e137bb991fa56cdf770524f70a049e846c906a20c1123c81888cc4b6",
-  "tamanho": 33504526,
+  "versao": "1.9.13",
+  "arquivo": "aura-sala2-1.9.13.zip",
+  "sha256": "e2be4d7b68755b48ba1b1d6f4a6584b15559748e4bf435e12d6d7c8712338f65",
+  "tamanho": 33505185,
   "exeMinimo": "1.9.0",
-  "notas": "Linhas para a controladora saem com ritmo (uma a cada 40 ms): fumaça, tubos e luz não se perdem mais. Fumaça do início 1,5 s depois do Iniciar. Decolagem: luz apagada e fumaça durante toda a decolagem, depois luz acesa. Alt+Shift+F3 reinicia a sessão; F11 não tira mais a tela cheia (com o .exe 1.9.12) e no .exe antigo um toque volta à tela cheia. Botão Testar fumaça (5 s).",
-  "publicado": "2026-12-11 00:14"
+  "notas": "Comandos para a controladora um de cada vez: cada linha espera o OK; se vier ERR parse (linha estragada) ou nenhuma resposta, manda de novo (até 3 vezes). Tubos, luz e fumaça não falham mais por linha recusada.",
+  "publicado": "2026-12-11 00:38"
 }
