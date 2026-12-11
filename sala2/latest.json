@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.3",
-  "arquivo": "aura-sala2-1.9.3.zip",
-  "sha256": "09a8170e2736967c3ac182678eb143c33dd369f876b38165c23bcb0de691be5f",
-  "tamanho": 33501310,
+  "versao": "1.9.4",
+  "arquivo": "aura-sala2-1.9.4.zip",
+  "sha256": "05f087be7fa062956ea66b02f69b1a996be4fa278ea6b363154c1b9249e668a5",
+  "tamanho": 33502073,
   "exeMinimo": "1.9.0",
-  "notas": "Atalhos do mediador: Alt+Shift+F12 acende/apaga a luz da sala; Alt+Shift+F4 reinicia o jogo (app e controladora).",
-  "publicado": "2026-12-10 22:45"
+  "notas": "Código criptografado na TV depois do chip novo (símbolos do quadro Dados do Reator); senha final da bancada do chip = 6159.",
+  "publicado": "2026-12-10 22:47"
 }
