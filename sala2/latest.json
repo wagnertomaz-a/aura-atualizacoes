@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.11",
-  "arquivo": "aura-sala2-1.9.11.zip",
-  "sha256": "fd678ecd98733bd501840b6c6dff6efe0dbc836bb416f9f610973b1591ec4c3b",
-  "tamanho": 33504093,
+  "versao": "1.9.12",
+  "arquivo": "aura-sala2-1.9.12.zip",
+  "sha256": "07190971e137bb991fa56cdf770524f70a049e846c906a20c1123c81888cc4b6",
+  "tamanho": 33504526,
   "exeMinimo": "1.9.0",
-  "notas": "Correção urgente: a 1.9.10 não conectava com a controladora (erro no envio do HELLO). Volta a conectar como na 1.9.9, mantendo o LCD da senha, a fumaça e o hexadecimal no staff.",
-  "publicado": "2026-12-11 00:00"
+  "notas": "Linhas para a controladora saem com ritmo (uma a cada 40 ms): fumaça, tubos e luz não se perdem mais. Fumaça do início 1,5 s depois do Iniciar. Decolagem: luz apagada e fumaça durante toda a decolagem, depois luz acesa. Alt+Shift+F3 reinicia a sessão; F11 não tira mais a tela cheia (com o .exe 1.9.12) e no .exe antigo um toque volta à tela cheia. Botão Testar fumaça (5 s).",
+  "publicado": "2026-12-11 00:14"
 }
