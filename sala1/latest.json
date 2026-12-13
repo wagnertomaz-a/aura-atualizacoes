@@ -1,9 +1,9 @@
 {
-  "versao": "0.9.5",
-  "arquivo": "aura-sala1-0.9.5.zip",
-  "sha256": "f4c38cc989dce9b313d464df90568511f57eb8359c6a02f392058749f80e1465",
-  "tamanho": 34459788,
+  "versao": "0.9.6",
+  "arquivo": "aura-sala1-0.9.6.zip",
+  "sha256": "a6dd9bf79ed0b1e07b976604fc2a8b7ec1fdd7701cc538b8ba890fedddb76abd",
+  "tamanho": 34460629,
   "exeMinimo": "0.9.0",
-  "notas": "Símbolos da criptografia conferidos com a arte do totem (S, V, W, H, J, M, números); palavras cabem no quadro",
-  "publicado": "2026-12-11 12:03"
+  "notas": "Conexão com a controladora mais robusta: porta certa por fabricante, troca de porta muda, buffer de 16 KB, diagnóstico no staff",
+  "publicado": "2026-12-13 12:28"
 }
