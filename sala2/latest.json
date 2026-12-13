@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.15",
-  "arquivo": "aura-sala2-1.9.15.zip",
-  "sha256": "1cd4cda291ae04c423c2b9c6f9e57cd98ed556d808fef8bc9c9b0bd68fc06daa",
-  "tamanho": 33505826,
+  "versao": "1.9.16",
+  "arquivo": "aura-sala2-1.9.16.zip",
+  "sha256": "51becda9aa88478625441e18df4af3e0cb81724d104fbdf04fccfe7fb5a8a0ee",
+  "tamanho": 33505969,
   "exeMinimo": "1.9.0",
-  "notas": "Reconexão com a controladora: fecha a porta de verdade (cancela a leitura antes), reabre se ela tiver ficado aberta por dentro e vigia se a controladora ficou calada (reabre sozinho em ~17 s). Não precisa mais fechar o app ou tirar a controladora da tomada.",
-  "publicado": "2026-12-13 11:33"
+  "notas": "Staff: botão Configurar energia do Windows (USB) — com o programa 1.9.16.",
+  "publicado": "2026-12-13 14:07"
 }
