@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.14",
-  "arquivo": "aura-sala2-1.9.14.zip",
-  "sha256": "7b76293b8e687f2d8e52e4c94dc49245575be441e608a66326d61bd6b64952fd",
-  "tamanho": 33505219,
+  "versao": "1.9.15",
+  "arquivo": "aura-sala2-1.9.15.zip",
+  "sha256": "1cd4cda291ae04c423c2b9c6f9e57cd98ed556d808fef8bc9c9b0bd68fc06daa",
+  "tamanho": 33505826,
   "exeMinimo": "1.9.0",
-  "notas": "Comandos um por vez com confirmação: se a controladora recusar (ERR parse) ou não responder, repete até 6 vezes com espera crescente. Corrige tubos e luz que falhavam durante o jogo.",
-  "publicado": "2026-12-11 00:39"
+  "notas": "Reconexão com a controladora: fecha a porta de verdade (cancela a leitura antes), reabre se ela tiver ficado aberta por dentro e vigia se a controladora ficou calada (reabre sozinho em ~17 s). Não precisa mais fechar o app ou tirar a controladora da tomada.",
+  "publicado": "2026-12-13 11:33"
 }
