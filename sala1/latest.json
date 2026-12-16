@@ -1,9 +1,9 @@
 {
-  "versao": "0.9.6",
-  "arquivo": "aura-sala1-0.9.6.zip",
-  "sha256": "a6dd9bf79ed0b1e07b976604fc2a8b7ec1fdd7701cc538b8ba890fedddb76abd",
-  "tamanho": 34460629,
+  "versao": "0.9.7",
+  "arquivo": "aura-sala1-0.9.7.zip",
+  "sha256": "d111dfffb4a9265406a5528e7e666a51d4ae679e62c0b6191cf424cdc6a85d08",
+  "tamanho": 34460862,
   "exeMinimo": "0.9.0",
-  "notas": "Conexão com a controladora mais robusta: porta certa por fabricante, troca de porta muda, buffer de 16 KB, diagnóstico no staff",
-  "publicado": "2026-12-13 12:28"
+  "notas": "Tags das 3 rochas certas cadastradas (53:B3/B4/B9:90:26:B6:00:01); outras tags = rocha incorreta",
+  "publicado": "2026-12-16 13:46"
 }
