@@ -1,9 +1,9 @@
 {
-  "versao": "0.9.11",
-  "arquivo": "aura-sala1-0.9.11.zip",
-  "sha256": "f6c2e8269da60edc29e44e4237f1edb996336986e088a7e1c85357c72868347b",
-  "tamanho": 34583286,
+  "versao": "0.9.12",
+  "arquivo": "aura-sala1-0.9.12.zip",
+  "sha256": "c8b8b895eec666458c3fbdf1a0ffcf5c09eac86803af592e73c053492befaed4",
+  "tamanho": 34583833,
   "exeMinimo": "0.9.0",
-  "notas": "Porta USB fechada antes de reiniciar/atualizar; aviso de porta presa no staff",
-  "publicado": "2026-12-18 17:43"
+  "notas": "Relatório registra cada enigma avançado pelo staff; sessão avançada de até 10 min = teste",
+  "publicado": "2026-12-18 18:00"
 }
