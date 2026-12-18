@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.17",
-  "arquivo": "aura-sala2-1.9.17.zip",
-  "sha256": "17030897a86a2f83d6edd29e81865bcfbdb88b3208a20b7cc11200b2ee2da87a",
-  "tamanho": 33629928,
+  "versao": "1.9.18",
+  "arquivo": "aura-sala2-1.9.18.zip",
+  "sha256": "1ed8765214392f416fb9671da0a3700918c4f7983abbd3568a44237fef0bf0e5",
+  "tamanho": 33630197,
   "exeMinimo": "1.9.0",
-  "notas": "Relatório do dia pelo Telegram (mesmo bot e código curto da Sala 1): hora em que o sistema foi iniciado, sessões, quem escapou, até onde chegaram, tempo médio e problemas de dispositivo",
-  "publicado": "2026-12-18 17:53"
+  "notas": "Relatório: enigma avançado pelo staff conta na sessão; sala resolvida em menos de 8 min = teste",
+  "publicado": "2026-12-18 18:00"
 }
