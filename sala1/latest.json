@@ -1,9 +1,9 @@
 {
-  "versao": "0.9.7",
-  "arquivo": "aura-sala1-0.9.7.zip",
-  "sha256": "d111dfffb4a9265406a5528e7e666a51d4ae679e62c0b6191cf424cdc6a85d08",
-  "tamanho": 34460862,
+  "versao": "0.9.8",
+  "arquivo": "aura-sala1-0.9.8.zip",
+  "sha256": "5a6a8c133db9660b9768adcd6d6f9058a4db41963b2a325f7a6a19e4f57738fa",
+  "tamanho": 34581888,
   "exeMinimo": "0.9.0",
-  "notas": "Tags das 3 rochas certas cadastradas (53:B3/B4/B9:90:26:B6:00:01); outras tags = rocha incorreta",
-  "publicado": "2026-12-16 13:46"
+  "notas": "Relatório do dia: abertura do app, sessões, resultados e problemas; PDF enviado pelo Telegram a partir das 17:30",
+  "publicado": "2026-12-18 12:02"
 }
