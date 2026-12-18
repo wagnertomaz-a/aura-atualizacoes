@@ -1,9 +1,9 @@
 {
-  "versao": "0.9.9",
-  "arquivo": "aura-sala1-0.9.9.zip",
-  "sha256": "b5633c23269075d100e5ea79e2e01b3bf78a689c3fcd5d33daf0b71060aedf09",
-  "tamanho": 34582439,
+  "versao": "0.9.10",
+  "arquivo": "aura-sala1-0.9.10.zip",
+  "sha256": "ef98e12ed43f521248b3815acc7dba8028a6cca599fd7c921c78e6ce769b3a34",
+  "tamanho": 34582879,
   "exeMinimo": "0.9.0",
-  "notas": "Telegram: liga com código curto (bot trancado na atualização)",
-  "publicado": "2026-12-18 12:38"
+  "notas": "Avisos de conexão claros (qual porta), tenta outra porta, problemas repetidos agrupados no relatório",
+  "publicado": "2026-12-18 17:40"
 }
