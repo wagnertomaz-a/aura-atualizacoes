@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.16",
-  "arquivo": "aura-sala2-1.9.16.zip",
-  "sha256": "51becda9aa88478625441e18df4af3e0cb81724d104fbdf04fccfe7fb5a8a0ee",
-  "tamanho": 33505969,
+  "versao": "1.9.17",
+  "arquivo": "aura-sala2-1.9.17.zip",
+  "sha256": "17030897a86a2f83d6edd29e81865bcfbdb88b3208a20b7cc11200b2ee2da87a",
+  "tamanho": 33629928,
   "exeMinimo": "1.9.0",
-  "notas": "Staff: botão Configurar energia do Windows (USB) — com o programa 1.9.16.",
-  "publicado": "2026-12-13 14:07"
+  "notas": "Relatório do dia pelo Telegram (mesmo bot e código curto da Sala 1): hora em que o sistema foi iniciado, sessões, quem escapou, até onde chegaram, tempo médio e problemas de dispositivo",
+  "publicado": "2026-12-18 17:53"
 }
