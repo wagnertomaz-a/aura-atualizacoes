@@ -1,9 +1,9 @@
 {
-  "versao": "0.9.8",
-  "arquivo": "aura-sala1-0.9.8.zip",
-  "sha256": "5a6a8c133db9660b9768adcd6d6f9058a4db41963b2a325f7a6a19e4f57738fa",
-  "tamanho": 34581888,
+  "versao": "0.9.9",
+  "arquivo": "aura-sala1-0.9.9.zip",
+  "sha256": "b5633c23269075d100e5ea79e2e01b3bf78a689c3fcd5d33daf0b71060aedf09",
+  "tamanho": 34582439,
   "exeMinimo": "0.9.0",
-  "notas": "Relatório do dia: abertura do app, sessões, resultados e problemas; PDF enviado pelo Telegram a partir das 17:30",
-  "publicado": "2026-12-18 12:02"
+  "notas": "Telegram: liga com código curto (bot trancado na atualização)",
+  "publicado": "2026-12-18 12:38"
 }
