@@ -1,9 +1,9 @@
 {
-  "versao": "0.9.12",
-  "arquivo": "aura-sala1-0.9.12.zip",
-  "sha256": "c8b8b895eec666458c3fbdf1a0ffcf5c09eac86803af592e73c053492befaed4",
-  "tamanho": 34583833,
+  "versao": "0.9.13",
+  "arquivo": "aura-sala1-0.9.13.zip",
+  "sha256": "dd3ebb9999dd20f84f409d17095d3e0118508f473deb1200887d0723ca1a5a72",
+  "tamanho": 34583973,
   "exeMinimo": "0.9.0",
-  "notas": "Relatório registra cada enigma avançado pelo staff; sessão avançada de até 10 min = teste",
-  "publicado": "2026-12-18 18:00"
+  "notas": "Código de saída aparece logo após a análise da 3ª rocha; código cabe no quadro",
+  "publicado": "2026-12-19 13:26"
 }
