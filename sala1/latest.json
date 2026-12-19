@@ -1,9 +1,9 @@
 {
-  "versao": "0.9.13",
-  "arquivo": "aura-sala1-0.9.13.zip",
-  "sha256": "dd3ebb9999dd20f84f409d17095d3e0118508f473deb1200887d0723ca1a5a72",
-  "tamanho": 34583973,
+  "versao": "0.9.14",
+  "arquivo": "aura-sala1-0.9.14.zip",
+  "sha256": "4b24fcc49f42df6c6d7991f12f00d57a04a5404a3316ba3a838bc82ad08d3019",
+  "tamanho": 34584168,
   "exeMinimo": "0.9.0",
-  "notas": "Código de saída aparece logo após a análise da 3ª rocha; código cabe no quadro",
-  "publicado": "2026-12-19 13:26"
+  "notas": "Código de saída a partir de 14:00: análise da 3ª rocha segura até lá",
+  "publicado": "2026-12-19 13:31"
 }
