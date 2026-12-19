@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.19",
-  "arquivo": "aura-sala2-1.9.19.zip",
-  "sha256": "72ee215afdf864ed49ceb391b8250d70977c0ee9799e82ebea3726c7df743f0b",
-  "tamanho": 33630940,
+  "versao": "1.9.20",
+  "arquivo": "aura-sala2-1.9.20.zip",
+  "sha256": "ebc172c7b8a4dea76c74eed3fa80608b85d2b1dfceda4a1fe87c005a7f9cbf6c",
+  "tamanho": 33630560,
   "exeMinimo": "1.9.0",
-  "notas": "Vigia do Genius: avisa botão preso e rodada que não começou; recomeça o Genius se a controladora reiniciar; botão Reiniciar Genius no staff",
-  "publicado": "2026-12-19 11:58"
+  "notas": "Card R1 muda só com o Genius Completo (sem contador de rodadas)",
+  "publicado": "2026-12-19 12:10"
 }
