@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.18",
-  "arquivo": "aura-sala2-1.9.18.zip",
-  "sha256": "1ed8765214392f416fb9671da0a3700918c4f7983abbd3568a44237fef0bf0e5",
-  "tamanho": 33630197,
+  "versao": "1.9.19",
+  "arquivo": "aura-sala2-1.9.19.zip",
+  "sha256": "72ee215afdf864ed49ceb391b8250d70977c0ee9799e82ebea3726c7df743f0b",
+  "tamanho": 33630940,
   "exeMinimo": "1.9.0",
-  "notas": "Relatório: enigma avançado pelo staff conta na sessão; sala resolvida em menos de 8 min = teste",
-  "publicado": "2026-12-18 18:00"
+  "notas": "Vigia do Genius: avisa botão preso e rodada que não começou; recomeça o Genius se a controladora reiniciar; botão Reiniciar Genius no staff",
+  "publicado": "2026-12-19 11:58"
 }
