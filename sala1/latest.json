@@ -1,9 +1,9 @@
 {
-  "versao": "0.9.14",
-  "arquivo": "aura-sala1-0.9.14.zip",
-  "sha256": "4b24fcc49f42df6c6d7991f12f00d57a04a5404a3316ba3a838bc82ad08d3019",
-  "tamanho": 34584168,
+  "versao": "0.9.15",
+  "arquivo": "aura-sala1-0.9.15.zip",
+  "sha256": "2bd22becdffa996064ee763bfd1a9ecd2c18e9b8730bf3debd975d23d1da6c2f",
+  "tamanho": 34584704,
   "exeMinimo": "0.9.0",
-  "notas": "Código de saída a partir de 14:00: análise da 3ª rocha segura até lá",
-  "publicado": "2026-12-19 13:31"
+  "notas": "Ritmo: tempo até 14:00 dividido entre as 3 análises; adiantamento segurado aos poucos em todos os carregamentos",
+  "publicado": "2026-12-19 13:48"
 }
