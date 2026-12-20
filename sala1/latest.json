@@ -1,9 +1,9 @@
 {
-  "versao": "0.9.15",
-  "arquivo": "aura-sala1-0.9.15.zip",
-  "sha256": "2bd22becdffa996064ee763bfd1a9ecd2c18e9b8730bf3debd975d23d1da6c2f",
-  "tamanho": 34584704,
+  "versao": "0.9.16",
+  "arquivo": "aura-sala1-0.9.16.zip",
+  "sha256": "3bfe2f4739e691364e882cf8d6ce4dd95a938fac15a5c2b74234fec634b2bbfb",
+  "tamanho": 34586140,
   "exeMinimo": "0.9.0",
-  "notas": "Ritmo: tempo até 14:00 dividido entre as 3 análises; adiantamento segurado aos poucos em todos os carregamentos",
-  "publicado": "2026-12-19 13:48"
+  "notas": "Relatório: toques repetidos = 1 sessão, avanços por enigma, finalizada pelo staff; atalho no scanner finaliza na hora",
+  "publicado": "2026-12-20 17:44"
 }
