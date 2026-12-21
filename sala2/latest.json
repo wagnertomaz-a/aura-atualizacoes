@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.20",
-  "arquivo": "aura-sala2-1.9.20.zip",
-  "sha256": "ebc172c7b8a4dea76c74eed3fa80608b85d2b1dfceda4a1fe87c005a7f9cbf6c",
-  "tamanho": 33630560,
+  "versao": "1.9.21",
+  "arquivo": "aura-sala2-1.9.21.zip",
+  "sha256": "222ba7faea975039ba2c30b6d92806311493469321eae0389863d2fdc24a4d00",
+  "tamanho": 33630731,
   "exeMinimo": "1.9.0",
-  "notas": "Card R1 muda só com o Genius Completo (sem contador de rodadas)",
-  "publicado": "2026-12-19 12:10"
+  "notas": "Atalhos Alt+Shift+F10/F12/F3: segurar a tecla vale 1 vez só (não repete)",
+  "publicado": "2026-12-21 11:54"
 }
