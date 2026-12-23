@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.21",
-  "arquivo": "aura-sala2-1.9.21.zip",
-  "sha256": "222ba7faea975039ba2c30b6d92806311493469321eae0389863d2fdc24a4d00",
-  "tamanho": 33630731,
+  "versao": "1.9.22",
+  "arquivo": "aura-sala2-1.9.22.zip",
+  "sha256": "37328f9f356dc38b40cb0dc28ec917a149d5c4e49ef72a32ef4a11de23263c88",
+  "tamanho": 33631271,
   "exeMinimo": "1.9.0",
-  "notas": "Atalhos Alt+Shift+F10/F12/F3: segurar a tecla vale 1 vez só (não repete)",
-  "publicado": "2026-12-21 11:54"
+  "notas": "Senha do chip na controladora: com firmware que tem Senha Correta, o app não escreve no LCD nem junta teclas; tubos com um envio e confirmação",
+  "publicado": "2026-12-23 13:05"
 }
