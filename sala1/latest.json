@@ -1,9 +1,9 @@
 {
-  "versao": "0.9.16",
-  "arquivo": "aura-sala1-0.9.16.zip",
-  "sha256": "3bfe2f4739e691364e882cf8d6ce4dd95a938fac15a5c2b74234fec634b2bbfb",
-  "tamanho": 34586140,
+  "versao": "0.9.17",
+  "arquivo": "aura-sala1-0.9.17.zip",
+  "sha256": "33028e985d1403bf2f666526dc67cf2cc687f7296072291062a602afa97eaed6",
+  "tamanho": 34587116,
   "exeMinimo": "0.9.0",
-  "notas": "Relatório: toques repetidos = 1 sessão, avanços por enigma, finalizada pelo staff; atalho no scanner finaliza na hora",
-  "publicado": "2026-12-20 17:44"
+  "notas": "Aviso de relatório enviado / não enviado / já enviado no meio da tela",
+  "publicado": "2026-12-24 08:51"
 }
