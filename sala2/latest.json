@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.23",
-  "arquivo": "aura-sala2-1.9.23.zip",
-  "sha256": "8350968700dce161851132a2f947bb62eb1a3b5841cb86bce4d9e9e699e5fa64",
-  "tamanho": 33632252,
+  "versao": "1.9.24",
+  "arquivo": "aura-sala2-1.9.24.zip",
+  "sha256": "f85632e340f572c38ffae026e80171f49c2dae212ecb5143e5ed44e435fe0dbc",
+  "tamanho": 33633151,
   "exeMinimo": "1.9.0",
-  "notas": "Relatório do dia: aviso no meio da tela (Relatório enviado + OK) e bloqueio de envio repetido",
-  "publicado": "2026-12-24 08:51"
+  "notas": "Sensores (chaves, chip, filtro) só valem com leitura nova da controladora; relatório mostra quais etapas o staff avançou",
+  "publicado": "2026-12-24 09:23"
 }
