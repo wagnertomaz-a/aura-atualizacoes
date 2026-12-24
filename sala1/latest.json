@@ -1,9 +1,9 @@
 {
-  "versao": "0.9.17",
-  "arquivo": "aura-sala1-0.9.17.zip",
-  "sha256": "33028e985d1403bf2f666526dc67cf2cc687f7296072291062a602afa97eaed6",
-  "tamanho": 34587116,
+  "versao": "0.9.18",
+  "arquivo": "aura-sala1-0.9.18.zip",
+  "sha256": "36dc8b42b9eaec84098a1677d6b0a98eb9b9d41d6d7fa44285adfa6b20f1df43",
+  "tamanho": 34587117,
   "exeMinimo": "0.9.0",
-  "notas": "Aviso de relatório enviado / não enviado / já enviado no meio da tela",
-  "publicado": "2026-12-24 08:51"
+  "notas": "Envio programado do relatório às 17:50",
+  "publicado": "2026-12-24 08:54"
 }
