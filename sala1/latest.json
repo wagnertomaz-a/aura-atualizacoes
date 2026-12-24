@@ -1,9 +1,9 @@
 {
-  "versao": "0.9.18",
-  "arquivo": "aura-sala1-0.9.18.zip",
-  "sha256": "36dc8b42b9eaec84098a1677d6b0a98eb9b9d41d6d7fa44285adfa6b20f1df43",
-  "tamanho": 34587117,
+  "versao": "0.9.19",
+  "arquivo": "aura-sala1-0.9.19.zip",
+  "sha256": "b61085ca68c68ef80c73a09fbe9fe3d839ace7577843157c07cab50db019e5d2",
+  "tamanho": 34587426,
   "exeMinimo": "0.9.0",
-  "notas": "Envio programado do relatório às 17:50",
-  "publicado": "2026-12-24 08:54"
+  "notas": "Controladora lenta não reabre a porta (evita perder avisos dos enigmas); relatório separa lenta x sem resposta",
+  "publicado": "2026-12-24 09:07"
 }
