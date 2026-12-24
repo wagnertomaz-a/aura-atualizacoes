@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.24",
-  "arquivo": "aura-sala2-1.9.24.zip",
-  "sha256": "f85632e340f572c38ffae026e80171f49c2dae212ecb5143e5ed44e435fe0dbc",
-  "tamanho": 33633151,
+  "versao": "1.9.25",
+  "arquivo": "aura-sala2-1.9.25.zip",
+  "sha256": "fa597a73ffaa17dec020f32adfa7eab9216121dad28084f5cafdb8114f06f50d",
+  "tamanho": 33633194,
   "exeMinimo": "1.9.0",
-  "notas": "Sensores (chaves, chip, filtro) só valem com leitura nova da controladora; relatório mostra quais etapas o staff avançou",
-  "publicado": "2026-12-24 09:23"
+  "notas": "Alt+Shift+F10 nos reatores avança um reator por vez (R1, R2, R3, só os que faltam)",
+  "publicado": "2026-12-24 09:25"
 }
