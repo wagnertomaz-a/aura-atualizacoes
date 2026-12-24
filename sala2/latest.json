@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.22",
-  "arquivo": "aura-sala2-1.9.22.zip",
-  "sha256": "37328f9f356dc38b40cb0dc28ec917a149d5c4e49ef72a32ef4a11de23263c88",
-  "tamanho": 33631271,
+  "versao": "1.9.23",
+  "arquivo": "aura-sala2-1.9.23.zip",
+  "sha256": "8350968700dce161851132a2f947bb62eb1a3b5841cb86bce4d9e9e699e5fa64",
+  "tamanho": 33632252,
   "exeMinimo": "1.9.0",
-  "notas": "Senha do chip na controladora: com firmware que tem Senha Correta, o app não escreve no LCD nem junta teclas; tubos com um envio e confirmação",
-  "publicado": "2026-12-23 13:05"
+  "notas": "Relatório do dia: aviso no meio da tela (Relatório enviado + OK) e bloqueio de envio repetido",
+  "publicado": "2026-12-24 08:51"
 }
