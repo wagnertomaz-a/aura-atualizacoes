@@ -1,9 +1,9 @@
 {
-  "versao": "0.9.19",
-  "arquivo": "aura-sala1-0.9.19.zip",
-  "sha256": "b61085ca68c68ef80c73a09fbe9fe3d839ace7577843157c07cab50db019e5d2",
-  "tamanho": 34587426,
+  "versao": "0.9.20",
+  "arquivo": "aura-sala1-0.9.20.zip",
+  "sha256": "5ec5fd4040c08a8faee5cd4a8125237761e92fee8d6450f7c38e6dd8bf66532f",
+  "tamanho": 34588182,
   "exeMinimo": "0.9.0",
-  "notas": "Controladora lenta não reabre a porta (evita perder avisos dos enigmas); relatório separa lenta x sem resposta",
-  "publicado": "2026-12-24 09:07"
+  "notas": "Atalhos Alt+Shift+0/1/2/3 (e F10 = 3) para lançar as rochas certas quando o leitor travar",
+  "publicado": "2026-12-25 11:31"
 }
