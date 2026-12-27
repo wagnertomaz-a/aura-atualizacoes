@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.25",
-  "arquivo": "aura-sala2-1.9.25.zip",
-  "sha256": "fa597a73ffaa17dec020f32adfa7eab9216121dad28084f5cafdb8114f06f50d",
-  "tamanho": 33633194,
+  "versao": "1.9.26",
+  "arquivo": "aura-sala2-1.9.26.zip",
+  "sha256": "0c3ca31f8abc9ebb299eead7c5d9cb6d4166eb42d5fedbff6af593a0c8ad5103",
+  "tamanho": 33633332,
   "exeMinimo": "1.9.0",
-  "notas": "Alt+Shift+F10 nos reatores avança um reator por vez (R1, R2, R3, só os que faltam)",
-  "publicado": "2026-12-24 09:25"
+  "notas": "Filtro R2 e sensores: resposta atrasada da controladora não desfaz mais o aviso de encaixado",
+  "publicado": "2026-12-27 15:01"
 }
