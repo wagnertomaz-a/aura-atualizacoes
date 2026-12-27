@@ -1,9 +1,9 @@
 {
-  "versao": "0.9.20",
-  "arquivo": "aura-sala1-0.9.20.zip",
-  "sha256": "5ec5fd4040c08a8faee5cd4a8125237761e92fee8d6450f7c38e6dd8bf66532f",
-  "tamanho": 34588182,
+  "versao": "0.9.21",
+  "arquivo": "aura-sala1-0.9.21.zip",
+  "sha256": "73952863e85c1972fac1d94f95553747db68de45dad78fc5b9449daaa22e62d4",
+  "tamanho": 34588490,
   "exeMinimo": "0.9.0",
-  "notas": "Atalhos Alt+Shift+0/1/2/3 (e F10 = 3) para lançar as rochas certas quando o leitor travar",
-  "publicado": "2026-12-25 11:31"
+  "notas": "Atualização automática com aviso 'Aplicativo atualizado'; F10 no scanner = nenhuma rocha certa",
+  "publicado": "2026-12-27 15:16"
 }
