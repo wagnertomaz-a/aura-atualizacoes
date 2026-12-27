@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.27",
-  "arquivo": "aura-sala2-1.9.27.zip",
-  "sha256": "ba3300ce0b34f3c8eb30e6016b3821100cb42380ee82a7b580feb93dd0c419f9",
-  "tamanho": 33633756,
+  "versao": "1.9.28",
+  "arquivo": "aura-sala2-1.9.28.zip",
+  "sha256": "1581a96a5602638bfe74ac7836ba33f70e9d49862c40c15c9c311fd113d1b624",
+  "tamanho": 33633858,
   "exeMinimo": "1.9.0",
-  "notas": "Vigia: sensores acesos no painel liberam filtro R2, chaves e chip; status mostra quando a controladora envia mas não recebe",
-  "publicado": "2026-12-27 15:05"
+  "notas": "Sensores: o app não pergunta mais à controladora sobre etapas já resolvidas na sessão",
+  "publicado": "2026-12-27 15:09"
 }
