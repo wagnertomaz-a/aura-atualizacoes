@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.26",
-  "arquivo": "aura-sala2-1.9.26.zip",
-  "sha256": "0c3ca31f8abc9ebb299eead7c5d9cb6d4166eb42d5fedbff6af593a0c8ad5103",
-  "tamanho": 33633332,
+  "versao": "1.9.27",
+  "arquivo": "aura-sala2-1.9.27.zip",
+  "sha256": "ba3300ce0b34f3c8eb30e6016b3821100cb42380ee82a7b580feb93dd0c419f9",
+  "tamanho": 33633756,
   "exeMinimo": "1.9.0",
-  "notas": "Filtro R2 e sensores: resposta atrasada da controladora não desfaz mais o aviso de encaixado",
-  "publicado": "2026-12-27 15:01"
+  "notas": "Vigia: sensores acesos no painel liberam filtro R2, chaves e chip; status mostra quando a controladora envia mas não recebe",
+  "publicado": "2026-12-27 15:05"
 }
