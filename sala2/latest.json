@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.28",
-  "arquivo": "aura-sala2-1.9.28.zip",
-  "sha256": "1581a96a5602638bfe74ac7836ba33f70e9d49862c40c15c9c311fd113d1b624",
-  "tamanho": 33633858,
+  "versao": "1.9.29",
+  "arquivo": "aura-sala2-1.9.29.zip",
+  "sha256": "4dfb87f12161ea0c83b36201d10ee378cdf782fc8e4e95e8978425411af27d9d",
+  "tamanho": 33634221,
   "exeMinimo": "1.9.0",
-  "notas": "Sensores: o app não pergunta mais à controladora sobre etapas já resolvidas na sessão",
-  "publicado": "2026-12-27 15:09"
+  "notas": "Atualiza sozinho sem sessão em curso (espera 1 min ou tela final há 3 min) e mostra aviso de aplicativo atualizado com OK",
+  "publicado": "2026-12-27 15:15"
 }
