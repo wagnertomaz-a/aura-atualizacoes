@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.30",
-  "arquivo": "aura-sala2-1.9.30.zip",
-  "sha256": "7ff1762554b9116f957d4795e2699dead05584999a2e6fc1b642825c8207c8bc",
-  "tamanho": 33634575,
+  "versao": "1.9.31",
+  "arquivo": "aura-sala2-1.9.31.zip",
+  "sha256": "afa3de1b6c4acc4c7475bd2149920ea74b622e8eeb5eb92076d3e5a58f35cda0",
+  "tamanho": 33634619,
   "exeMinimo": "1.9.0",
-  "notas": "Genius: card com 10 espaços (sequências feitas), leitura a cada 2 s e R1 resolvido ao chegar em 10 mesmo sem o aviso Genius Completo",
-  "publicado": "2026-12-27 16:00"
+  "notas": "Chip, chaves e filtro reconhecidos na hora (sem espera de confirmação); tela da senha em 1,2 s e teclas aceitas na hora",
+  "publicado": "2026-12-29 18:52"
 }
